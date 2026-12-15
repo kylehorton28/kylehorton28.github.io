@@ -3,6 +3,10 @@ layout: default
 title: Kyle Horton
 ---
 
+[Home](./) | [Research](research.html) | [Publications](publications.html) | [CV](cv.html)
+
+---
+
 ## About
 
 Brief introduction to your current role, affiliation, and core research focus.
