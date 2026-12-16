@@ -6,10 +6,10 @@ title: Kyle Horton
 
 ## About
 
-Brief introduction to your current role, affiliation, and core research focus.
+
 
 ## Academic Background
-I completed my undergraduate studies at the University of Wisconsin - Madison with a double-major in electrical engineering and mathematics. 
+I completed my undergraduate studies at the University of Wisconsin-Madison in 2025 with a double-major in electrical engineering and mathematics. My coursework there largely revolved around control theory and power systems, while my research focused on data-driven control and was advised by professor Jeremy Coulson. After graduating, I moved to begin a PhD at the University of Pennsylvania under the supervision of professors Nikolai Matni and George Pappas, where my research interests have developed into what they are today. In fall of 2025, I was awarded the Elsa, Paul and Leah Koditschek Doctoral Fellowship for my first year of studies at Penn, and in the spring of 2026 I was also a recipient of the NSF Graduate Research Fellowship.
 
 
 ## Contact
