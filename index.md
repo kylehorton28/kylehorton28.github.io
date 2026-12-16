@@ -8,15 +8,8 @@ title: Kyle Horton
 
 Brief introduction to your current role, affiliation, and core research focus.
 
-## Research
-
-* **Topic / Project One:** Short summary of what you study and key findings or links.
-* **Topic / Project Two:** Short summary of methods, applications, or collaborators.
-
-<!-- ## Publications & Preprints
-
-* **Paper Title.** *Journal or Venue*, Year. [PDF / arXiv / Code](#) -->
-
+## Academic Background
+I completed my undergraduate studies at the University of Wisconsin - Madison with a double-major in electrical engineering and mathematics. 
 
 
 ## Contact

@@ -3,13 +3,10 @@ layout: default
 title: Kyle Horton
 ---
 
-[Home](./) | [Research](research.html) | [Teaching](teaching.html) | [CV](cv.html)
-
----
-
 ## Teaching
 
-I am a passionate educator and have been seeking out opportunities to interact with students since early in my undergraduate career. I aspire to 
+I am a passionate educator; I aspire to provide students with clear, helpful instruction and nurture their love for learning by emphasizing the beauty in the subjects I teach. I have been seeking out pedagogical opportunities since early in my undergraduate career. I have been fortunate to have had many such opportunities to work with students, which I have summarized below.
+
 
 ### University of Pennsylvania
 * Convex Optimization (ESE 6500) - Spring 2027, Head TA
