@@ -5,7 +5,7 @@ title: Kyle Horton
 
 
 ## About
-
+I am a PhD student in my second year at the University of Pennsylvania advised by professors Nikolai Matni and George Pappas. I am broadly interested in the intersection of control theory and learning, as well as co-design for control systems. 
 
 
 ## Academic Background
