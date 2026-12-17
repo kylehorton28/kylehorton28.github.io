@@ -9,7 +9,7 @@ title: Kyle Horton
   <div style="flex: 1; min-width: 240px;">
     <p>I am a PhD student in my second year at the University of Pennsylvania advised by professors Nikolai Matni and George Pappas. I am broadly interested in the intersection of control theory and learning, as well as co-design for control systems. </p>
   </div>
-  <img src="{{ '/horton_headshot.jpg' | relative_url }}" alt="Portrait of Kyle Horton" style="width: 180px; max-width: 100%; border-radius: 8px; object-fit: cover;">
+  <img src="{{ '/horton_headshot.jpg' | relative_url }}" alt="Portrait of Kyle Horton" style="width: 225px; max-width: 100%; border-radius: 8px; object-fit: cover;">
 </div>
 
 
