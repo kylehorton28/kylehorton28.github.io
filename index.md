@@ -5,14 +5,12 @@ title: Kyle Horton
 
 
 ## About
-<div style="display: flex; align-items: flex-start; gap: 24px; flex-wrap: wrap;">
+<div style="display: flex; align-items: flex-start; gap: 48px; flex-wrap: wrap;">
   <div style="flex: 1; min-width: 240px;">
-    <p>I am a PhD student in my second year at the University of Pennsylvania advised by professors Nikolai Matni and George Pappas. I am broadly interested in the intersection of control theory and learning, as well as co-design for control systems. </p>
+    <p>I am a PhD student in my second year at the University of Pennsylvania advised by professors Nikolai Matni and George Pappas. I am broadly interested in the intersection of control theory and learning, as well as co-design for control systems. Outside of academics, I enjoy indoor bouldering, biking, tennis, 20th century music, and mathematics, among many other things. I particularly appreciate differential and algebraic topology, Dmitri Shostakovich, and obsessively dusting the furniture in my apartment. As a native Midwesterner, the strongest parts of my identity are wearing shorts until -20 F, being Minnesota-nice to people, and Culvers frozen custard. </p>
   </div>
   <img src="{{ '/horton_headshot.jpg' | relative_url }}" alt="Portrait of Kyle Horton" style="width: 225px; max-width: 100%; border-radius: 8px; object-fit: cover;">
 </div>
-
-
 
 
 ## Academic Background
